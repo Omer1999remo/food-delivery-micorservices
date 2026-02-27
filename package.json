@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/core": "^10.0.0",
+    "@nestjs/microservices": "^10.0.0",
+    "@nestjs/platform-express": "^10.0.0",
+    "bcryptjs": "^2.4.3",
+    "class-validator": "^0.14.0",
+    "reflect-metadata": "^0.1.13",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.0.0",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20.0.0",
+    "concurrently": "^9.2.1",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "start:gateway": "nest start gateway",
+    "start:restaurant": "nest start restaurant",
+    "start:order": "nest start order",
+    "start:user": "nest start user",
+    "start:all": "concurrently \"npm run start:gateway\" \"npm run start:restaurant\" \"npm run start:order\" \"npm run start:user\""
+  }
+}
